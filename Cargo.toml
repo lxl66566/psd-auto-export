@@ -4,12 +4,12 @@ version      = "0.1.1"
 edition      = "2024"
 rust-version = "1.85"
 description  = "Watch PSD files and auto-export them to common image formats"
-keywords     = ["psd", "watch", "export", "convert"]
-categories   = ["command-line-utilities", "multimedia::images"]
 readme       = "README.md"
 homepage     = "https://github.com/lxl66566/psd-auto-export"
 repository   = "https://github.com/lxl66566/psd-auto-export"
 license      = "MIT OR Apache-2.0"
+keywords     = ["convert", "export", "psd", "watch"]
+categories   = ["command-line-utilities", "multimedia::images"]
 include      = ["/CHANGELOG.md", "/LICENSE-*", "/README.md", "/benches/**", "/src/**", "/tests/**"]
 
 [[bin]]
@@ -21,11 +21,11 @@ anyhow            = "1"
 clap              = { version = "4.6", features = ["derive"] }
 image             = "0.25"
 log               = "0.4"
-notify            = "8.2"
-pretty_env_logger = "0.5"
-psd               = "0.3.5"
-rayon             = "1.12.0"
-walkdir           = "2.5"
+notify            = "9"
+pretty_env_logger = "0.6"
+psd               = "0.3"
+rayon             = "1"
+walkdir           = "3"
 # backon = "1.5.0"
 
 [lints.clippy]
