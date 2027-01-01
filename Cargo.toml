@@ -22,7 +22,7 @@ clap              = { version = "4.6", features = ["derive"] }
 image             = "0.25"
 log               = "0.4"
 notify            = "8.2"
-pretty_env_logger = "0.5"
+pretty_env_logger = "0.6"
 psd               = "0.3.5"
 rayon             = "1.12.0"
 walkdir           = "2.5"
